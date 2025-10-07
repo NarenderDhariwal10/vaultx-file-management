@@ -3,7 +3,7 @@
 VaultX is a **secure, scalable, and cloud-native file management system** built for modern teams.  
 It enables users to **upload, organize, share, and version files** with **RBAC (Role-Based Access Control)**, **AWS S3 storage**, **JWT authentication**, **Redis caching**, and **audit logging**.
 
-![Screenshot](/frontend/docs/Screenshot.png)
+![Screenshot](/frontend/Docs/Screenshot.png)
 
 ## ✨ Features
 
